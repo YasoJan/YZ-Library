@@ -1,0 +1,1 @@
+An open source library for users to keep track of the books they've read.
